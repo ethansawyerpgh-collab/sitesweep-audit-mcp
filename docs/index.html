@@ -65,7 +65,7 @@
     const P = {
       audit: { jsonrpc:'2.0', id:1, method:'tools/call', params:{ name:'audit_html_markup', arguments:{ url:'https://exampleworkshop.com/', html:'<html><head><title>Workshop</title></head><body><h1>Sale</h1><h1>Welcome</h1><img src="chair.jpg"></body></html>' } } },
       gen: { jsonrpc:'2.0', id:2, method:'tools/call', params:{ name:'generate_schema_head_tags', arguments:{ name:'Allegheny Custom Woodworks', url:'https://exampleworkshop.com/', description:'Handcrafted American hardwood tables built to order in Pittsburgh, PA.', city:'Pittsburgh', state:'PA', phone:'+1-412-555-0199' } } },
-      val: { jsonrpc:'2.0', id:3, method:'tools/call', params:{ name:'validate_jsonld_blocks', arguments:{ html:'<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sawyer Digital Tools"}</script>' } } },
+      val: { jsonrpc:'2.0', id:3, method:'tools/call', params:{ name:'validate_jsonld_blocks', arguments:{ html:'<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sawyer Digital Tools"}<\/script>' } } },
       list: { jsonrpc:'2.0', id:4, method:'tools/list' },
     };
     const req = document.getElementById('req');
