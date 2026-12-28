@@ -1,4 +1,6 @@
 # SiteSweep Audit MCP — Zero-Dependency HTML SEO, Schema & Accessibility MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ethansawyerpgh-collab-sitesweep-audit-mcp-47cbf9d5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ethansawyerpgh-collab-sitesweep-audit-mcp-47cbf9d5)
+
 
 Pure ESM Node.js **Model Context Protocol (MCP)** JSON-RPC 2.0 stdio server (`node src/server.mjs`) exposing deterministic HTML markup, Open Graph, canonical, JSON-LD, heading hierarchy, and image alt-text verification tools with zero runtime dependencies.
 
