@@ -1,0 +1,21 @@
+{
+  "name": "sitesweep-audit-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js MCP JSON-RPC 2.0 server for deterministic HTML head SEO, Open Graph, canonical, JSON-LD, heading hierarchy, tel: link, and image alt-text auditing.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/sitesweep.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "seo",
+    "html-audit",
+    "json-ld",
+    "accessibility",
+    "open-graph"
+  ],
+  "author": "Ethan Sawyer",
+  "license": "MIT"
+}
