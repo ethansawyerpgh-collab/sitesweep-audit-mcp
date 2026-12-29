@@ -12,3 +12,8 @@ Pure ESM Node.js **Model Context Protocol (MCP)** JSON-RPC 2.0 stdio server (`no
 1. `audit_html_markup` — Scores raw HTML and identifies missing title, meta description, canonical, Open Graph, JSON-LD, competing H1s, and missing image `alt` text.
 2. `generate_schema_head_tags` — Generates valid `LocalBusiness` Schema.org JSON-LD, Open Graph, and canonical head tags.
 3. `validate_jsonld_blocks` — Extracts and JSON-validates every `application/ld+json` block inside an HTML document.
+
+## Ready-to-Install Agent Skill & Companion Kits
+- **Agensi Agent Skill (Claude Code / Cursor / Codex):** https://www.agensi.io/skills/sitesweep-seo-schema-audit
+- **Direct Polar.sh CLI & Proposal Bundle:** https://buy.polar.sh/polar_cl_mnswnNZhNHEu8Rh7pf53FGJY7O1PmOVIAfY6s4IXKTM
+- **Full Developer & SEO Catalog:** https://ethansawyerpgh-collab.github.io/sawyer-digital-tools/
